@@ -56,6 +56,8 @@ jobs:
 
       - name: Install dependencies
         run: |
+          # Malformed Laravel advisory ranges flag every laravel/framework version
+          composer config audit.ignore PKSA-4hy6-m98j-dz9f PKSA-8qx3-n5y5-vvnd
           composer require "illuminate/contracts:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --no-interaction --no-update
           composer update --${{ matrix.dependency-version }} --prefer-dist --no-interaction
 
