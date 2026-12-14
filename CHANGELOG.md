@@ -4,6 +4,10 @@ All notable changes to `laravel-route-statistics` will be documented in this fil
 
 ## Changes
 
+### 4.5.0 - 2026-12-14
+
+- Add PHP 8.6 support
+
 ### 4.4.0 - 2026-06-03
 
 - Add PHP 8.5 support
